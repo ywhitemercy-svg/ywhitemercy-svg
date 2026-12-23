@@ -1,8 +1,8 @@
 // EDIT THIS FILE: replace placeholders with your real information.
 const profile = {
-  name: "Your Name",
+  name: "Mercy White",
   email: "hello@example.com",
-  github: "https://github.com/YOUR_USERNAME",
+  github: "https://github.com/ywhitemercy-svg",
   linkedin: "https://www.linkedin.com/in/YOUR_PROFILE/",
   resume: "https://docs.google.com/document/d/YOUR_DOCUMENT_ID/edit?usp=sharing"
 };
