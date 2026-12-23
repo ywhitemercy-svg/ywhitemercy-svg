@@ -3,7 +3,7 @@ const profile = {
   name: "Mercy White",
   email: "ywhitemrcy@gmail.com",
   github: "https://github.com/ywhitemercy-svg",
-  linkedin: "https://www.linkedin.com/in/Mecy Y AREDO/",
+  linkedin: "https://www.linkedin.com/in/Mercy Y Aredo/",
   resume: "https://docs.google.com/document/d/YOUR_DOCUMENT_ID/edit?usp=sharing"
 };
 // Replace these illustrative project entries with work you actually completed.
